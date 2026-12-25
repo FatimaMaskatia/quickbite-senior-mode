@@ -10,6 +10,8 @@ QuickBite is a food-ordering web app with two interfaces:
 We built the app for our Human-Computer Interaction course project at the Institute of Business Administration (IBA), Karachi. We then evaluated it in a within-subjects usability study with 16 older adults.
 
 **Live app:** [seniorfoodapp.netlify.app](https://seniorfoodapp.netlify.app)
+
+
 **Paper:** [Guided and Adaptive: Designing and Evaluating a Senior Mode for Food Ordering with Older Adults in Pakistan](paper/QuickBite_Senior_Mode_IEEE.pdf)
 
 ---
